@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Força &amp; Movimento</title>
+    <!-- Ligação com o arquivo CSS externo -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Ligação com o arquivo JavaScript usando defer para rodar após o HTML carregar -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Cabeçalho principal com título e menu de navegação -->
+    <header class="topo">
+        <h1>Academia Força &amp; Movimento</h1>
+        <nav class="menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#modalidades">Modalidades</a>
+            <a href="#simulador">Simulador de Plano</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+        <!-- Seção de apresentação -->
+        <section id="sobre" class="secao">
+            <h2>Treine no seu ritmo</h2>
+            <p>A <strong>Academia Força &amp; Movimento</strong> oferece estrutura completa para quem busca saúde, condicionamento físico e qualidade de vida.</p>
+            <img src="img/treino.jpg" alt="Pessoas treinando com halteres em uma academia iluminada">
+        </section>
+
+        <!-- Seção de modalidades em grade e lista -->
+        <section id="modalidades" class="secao">
+            <h2>Nossas Modalidades</h2>
+            <div class="galeria">
+                <article class="cartao">
+                    <h3>Musculação</h3>
+                    <p>Equipamentos modernos e acompanhamento de instrutores em todos os horários.</p>
+                </article>
+                <article class="cartao">
+                    <h3>Funcional</h3>
+                    <p>Treinos dinâmicos focados em resistência, agilidade e gasto calórico.</p>
+                </article>
+                <article class="cartao">
+                    <h3>Spinning</h3>
+                    <p>Aulas coletivas em bicicleta ergométrica com música e alta intensidade.</p>
+                </article>
+            </div>
+
+            <h3>Benefícios inclusos na matrícula</h3>
+            <ul>
+                <li>Avaliação física inicial gratuita</li>
+                <li>Acesso livre de segunda a sábado</li>
+                <li>Vestiários com armários rotativos</li>
+            </ul>
+        </section>
+
+        <!-- Seção com formulário interativo -->
+        <section id="simulador" class="secao">
+            <h2>Simulador de Mensalidade</h2>
+            <p>Informe seu nome, o valor do plano desejado e a quantidade de meses para calcular o total com desconto.</p>
+
+            <form id="form-plano">
+                <label for="nome">Nome do aluno</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="mensalidade">Valor mensal do plano (R$)</label>
+                <input type="number" id="mensalidade" placeholder="Ex: 120">
+
+                <label for="meses">Quantidade de meses (1 a 24)</label>
+                <input type="number" id="meses" placeholder="Ex: 6">
+
+                <button type="submit">Calcular Plano</button>
+            </form>
+
+            <!-- Área onde o JavaScript exibe o resultado ou a mensagem de erro -->
+            <p id="resultado" class="mensagem"></p>
+        </section>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer class="rodape">
+        <p>Academia Força &amp; Movimento - Projeto escolar de Desenvolvimento de Sistemas</p>
+    </footer>
+
+</body>
+</html>
